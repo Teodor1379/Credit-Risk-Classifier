@@ -32,9 +32,9 @@
 
 С избрания праг 0.64 моделът открива 65% от длъжниците, а сред отхвърлените клиенти длъжници са 29%.
 
-![roc_curves](Figures/roc_curves.png)
+![roc_curves](Figures/Images_010.png)
 
-![threshold_selection](Figures/threshold_selection.png)
+![threshold_selection](Figures/Images_008.png)
 
 ## Ограничения
 
@@ -45,11 +45,11 @@
 Проектът е разработен с Python 3.13.
 
 ```bash
-pip install -r requirements.txt
+pip install -r Requirements.txt
 jupyter notebook Main.ipynb
 ```
 
-Клетките се изпълняват последователно от първата до последната. Това отнема около 15 минути и записва наново `Results` и `Figures`.
+Клетките се изпълняват последователно от първата до последната. Това отнема около 15 минути и записва наново `Figures`.
 
 ## Файлове
 
@@ -59,6 +59,5 @@ jupyter notebook Main.ipynb
 | `Documentation.pdf` | Подробна документация |
 | `Documentation.typ` | Изходен код на документацията на Typst |
 | `Data`, `Data.zip` | Данните и оригиналният им архив |
-| `Results` | Таблици и числови резултати |
 | `Figures` | Графики |
-| `requirements.txt` | Необходими библиотеки |
+| `Requirements.txt` | Необходими библиотеки |
