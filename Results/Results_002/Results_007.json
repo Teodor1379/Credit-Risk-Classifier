@@ -1,0 +1,34 @@
+{
+    "feature": "RevolvingUtilizationOfUnsecuredLines",
+    "threshold": 0.49497613771959137,
+    "samples": 127499,
+    "rate": 0.5000000000002937,
+    "left": {
+        "feature": "NumberOfTime30-59DaysPastDueNotWorse",
+        "threshold": 0.49999999431556835,
+        "samples": 92176,
+        "rate": 0.2796691967867939,
+        "left": {
+            "samples": 82103,
+            "rate": 0.20800665462118675
+        },
+        "right": {
+            "samples": 10073,
+            "rate": 0.6002024500331232
+        }
+    },
+    "right": {
+        "feature": "NumberOfTimes90DaysLate",
+        "threshold": 0.49999999561478303,
+        "samples": 35323,
+        "rate": 0.7417870489496597,
+        "left": {
+            "samples": 30269,
+            "rate": 0.6578517368296339
+        },
+        "right": {
+            "samples": 5054,
+            "rate": 0.9246375754650608
+        }
+    }
+}

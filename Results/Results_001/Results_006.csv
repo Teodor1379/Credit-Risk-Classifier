@@ -1,0 +1,11 @@
+feature,spearman
+RevolvingUtilizationOfUnsecuredLines,0.2414303543103073
+age,-0.11607387969982921
+NumberOfTime30-59DaysPastDueNotWorse,0.24984079339922496
+DebtRatio,0.02047047130335996
+MonthlyIncome,-0.06697956893577271
+NumberOfOpenCreditLinesAndLoans,-0.039583219565994074
+NumberOfTimes90DaysLate,0.33710775740227655
+NumberRealEstateLoansOrLines,-0.03136798905593088
+NumberOfTime60-89DaysPastDueNotWorse,0.2665600652963498
+NumberOfDependents,0.047802112752518146

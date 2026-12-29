@@ -1,0 +1,35 @@
+{
+    "upper": {
+        "RevolvingUtilizationOfUnsecuredLines": 1.0944433748600018,
+        "DebtRatio": 4983.020000000004
+    },
+    "medians": {
+        "RevolvingUtilizationOfUnsecuredLines": 0.154042447,
+        "age": 52.0,
+        "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+        "DebtRatio": 0.366640441,
+        "MonthlyIncome": 5400.0,
+        "NumberOfOpenCreditLinesAndLoans": 8.0,
+        "NumberOfTimes90DaysLate": 0.0,
+        "NumberRealEstateLoansOrLines": 1.0,
+        "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+        "NumberOfDependents": 0.0
+    },
+    "features": [
+        "RevolvingUtilizationOfUnsecuredLines",
+        "age",
+        "NumberOfTime30-59DaysPastDueNotWorse",
+        "DebtRatio",
+        "MonthlyIncome",
+        "NumberOfOpenCreditLinesAndLoans",
+        "NumberOfTimes90DaysLate",
+        "NumberRealEstateLoansOrLines",
+        "NumberOfTime60-89DaysPastDueNotWorse",
+        "NumberOfDependents",
+        "missingindicator_NumberOfTime30-59DaysPastDueNotWorse",
+        "missingindicator_MonthlyIncome",
+        "missingindicator_NumberOfTimes90DaysLate",
+        "missingindicator_NumberOfTime60-89DaysPastDueNotWorse",
+        "missingindicator_NumberOfDependents"
+    ]
+}

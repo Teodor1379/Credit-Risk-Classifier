@@ -1,0 +1,11 @@
+feature,p99,max,above_p99
+RevolvingUtilizationOfUnsecuredLines,1.0944433748600018,50708.0,1050
+age,87.0,109.0,900
+NumberOfTime30-59DaysPastDueNotWorse,3.0,12.0,915
+DebtRatio,4983.020000000004,329664.0,1050
+MonthlyIncome,25000.0,3008750.0,832
+NumberOfOpenCreditLinesAndLoans,24.0,58.0,1016
+NumberOfTimes90DaysLate,2.0,17.0,885
+NumberRealEstateLoansOrLines,4.0,54.0,1005
+NumberOfTime60-89DaysPastDueNotWorse,2.0,11.0,330
+NumberOfDependents,4.0,10.0,713

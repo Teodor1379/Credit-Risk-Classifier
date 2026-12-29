@@ -1,0 +1,9 @@
+{
+    "rows": 150000,
+    "columns": 10,
+    "duplicates": 609,
+    "age_zero": 1,
+    "special_codes": 269,
+    "positive_rate": 0.06684,
+    "rows_after": 149999
+}
